@@ -1,0 +1,9 @@
+.env
+data/chroma_db/
+data/bm25_index.json
+__pycache__/
+*.pyc
+.venv/
+*.pdf
+*.PDF
+data/pdfs/
